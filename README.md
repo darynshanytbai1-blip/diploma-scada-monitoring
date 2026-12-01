@@ -26,7 +26,7 @@
 ## Диаграммалар
 
 ### 3. Activity: Апаттық оқиғаны өңдеу
-![Activity](diagrams/03-activity.png)
+![Activity](docs/diagrams/03-activity.png)
 
 ### 4. Sequence: Апаттық оқиғаны өңдеу
-![Sequence](diagrams/04-sequence.png)
+![Sequence](docs/diagrams/04-sequence.png)
