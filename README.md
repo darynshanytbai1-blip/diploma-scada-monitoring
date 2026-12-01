@@ -23,17 +23,10 @@
 2. Жүйе тәулік бойы үздіксіз жұмыс істеуі керек
 3. Рөлдер бойынша қолжетімділік бөлінуі керек (оператор, инженер, әкімші)
 
-<!--## Диаграммалар
-### 1. Use Case
-<!-- Кейін толтырылады: 1-жұмыс -->
-<!--![Use Case](docs/diagrams/01-usecase.png)
-
-### 2. Class
-<!-- Кейін толтырылады: 2-жұмыс -->
-<!--![Class](docs/diagrams/02-class.png)-->
+## Диаграммалар
 
 ### 3. Activity: Апаттық оқиғаны өңдеу
-![Activity](docs/diagrams/03-activity.png)
+![Activity](diagrams/03-activity.png)
 
 ### 4. Sequence: Апаттық оқиғаны өңдеу
-![Sequence](docs/diagrams/04-sequence.png)
+![Sequence](diagrams/04-sequence.png)
